@@ -110,7 +110,7 @@ document.querySelector("#spendeForm").onsubmit = function (event) {
 
   //Alle Fehler werden gleichzeitig angezeigt, erst danach wird abgebrochen
   if (!formularGueltig) {
-    return false;
+    return;
   }
 
   //Ortsangabe, die bei Abholung die eingegebene Adresse ist und sonst die Geschäftsstelle
