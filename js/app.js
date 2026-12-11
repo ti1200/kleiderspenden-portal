@@ -156,7 +156,7 @@ document.querySelector("#spendeForm").onsubmit = function (event) {
 
   //Formular ausblenden, Bestätigung einblenden und nach oben scrollen
   document.querySelector("#formular").style.display = "none";
-  document.querySelector("#bestaetigungBereich").style.display = "block";
+  document.querySelector("#bestaetigungBereich").style.display = "flex";
   window.scrollTo(0, 0);
 };
 
@@ -175,6 +175,6 @@ document.querySelector("#neueSpendeBtn").onclick = function () {
   document.querySelector("#kleiderFehler").classList.remove("d-block");
 
   //Formular wieder anzeigen und Bestätigung ausblenden
-  document.querySelector("#formular").style.display = "block";
+  document.querySelector("#formular").style.display = "flex";
   document.querySelector("#bestaetigungBereich").style.display = "none";
 };
